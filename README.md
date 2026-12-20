@@ -1,6 +1,6 @@
 # Spanish Rush
 
-Spanish Rush adalah game tebak kata interaktif berbasis teks dan suara untuk melatih kosakata serta pelafalan bahasa Spanyol. Pemain ditantang untuk menerjemahkan kata dari bahasa Indonesia ke bahasa Spanyol dengan cara mengucapkannya langsung lewat mikrofon sebelum waktu habis.
+Spanish Rush adalah game tebak kata interaktif berbasis teks dan suara untuk melatih kosakata serta pelafalan bahasa Spanyol. Pemain ditantang untuk menerjemahkan kata dari bahasa Indonesia ke bahasa Spanyol dengan cara mengucapkannya langsung lewat mikrofon.
 
 ## Fitur Utama
 
