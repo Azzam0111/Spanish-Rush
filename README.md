@@ -5,7 +5,6 @@ Spanish Rush adalah game tebak kata interaktif berbasis teks dan suara untuk mel
 ## Fitur Utama
 
 * **Empat Pilihan Level:** Tersedia tingkat kesulitan Mudah, Sedang, Sulit, dan Impossible dengan tantangan kata yang semakin kompleks.
-* **Kontrol Suara (Voice Recognition):** Jawaban tidak diketik, melainkan diucapkan langsung menggunakan mikrofon dan sistem akan menilai ketepatan pelafalannya.
 * **Fitur Bantuan (Hint):** Pemain bisa menukarkan poin yang sudah terkumpul untuk membuka petunjuk berupa huruf pertama dan jumlah huruf dari jawaban.
 * **Sistem Streak dan Bonus Nyawa:** Menjawab benar secara beruntun akan memicu sistem kombo yang memberikan tambahan nyawa ekstra.
 
