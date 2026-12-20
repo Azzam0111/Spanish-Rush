@@ -18,13 +18,13 @@ Spanish Rush adalah game tebak kata interaktif berbasis teks dan suara untuk mel
 
 ## Aturan Permainan
 
-* **Nyawa dan Poin:** Setiap level memiliki jumlah nyawa awal dan bobot poin yang berbeda per kata.
+* Setiap level memiliki jumlah nyawa awal dan tambahan poin yang berbeda per kata.
   * **Mudah:** 3 Nyawa | +10 Poin
   * **Sedang:** 3 Nyawa | +20 Poin
   * **Sulit:** 2 Nyawa | +30 Poin
   * **Impossible:** 1 Nyawa | +50 Poin
-* **Penggunaan Hint:** Menggunakan hint akan mengurangi skor sebesar 5 poin (minimal harus memiliki 5 poin untuk menggunakannya).
-* **Kombo Streak:** Setiap 3 kali menjawab benar berturut-turut, pemain akan mendapatkan bonus +1 nyawa.
-* **Penalti:** Jika jawaban salah atau suara tidak terdengar jelas, nyawa berkurang 1 dan hitungan streak kembali ke 0.
-* **Akhir Permainan:** Game selesai jika seluruh kata pada level tersebut berhasil ditebak atau jika nyawa habis (Game Over).
+* Menggunakan hint akan mengurangi skor sebesar 5 poin (minimal harus memiliki 5 poin untuk menggunakannya).
+* Setiap 3 kali menjawab benar berturut-turut, pemain akan mendapatkan bonus +1 nyawa.
+* Jika jawaban salah atau suara tidak terdengar jelas, nyawa berkurang 1 dan hitungan streak kembali ke 0.
+* Game selesai jika nyawa habis (Game Over).
 
